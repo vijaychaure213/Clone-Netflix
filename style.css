@@ -1,0 +1,377 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url("./Images/Netflix1.jpg");
+
+    background-size: cover;      /* 👈 important */
+    background-position: center; /* 👈 center karega */
+    background-repeat: no-repeat;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav> header>#left>img{
+    width: 13rem;
+    padding-left: 150px;
+    margin-top: -4%;
+}
+
+#right{
+    display: flex;
+    justify-content: right;
+    margin: -70px;
+    gap: 2rem;
+}
+header >#right{
+    padding: 0%;
+    margin-right: -270%;
+}
+#right >a >button{
+    color: white;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-weight: 400;
+}
+#right >select{
+    border: 1px solid rgb(118, 118, 118);
+    border-radius: 5px;
+    background-color: transparent;
+    color: white;
+    padding-right: 0.75rem;
+    padding-left: 2.25rem;
+    padding-bottom: 0.375rem;
+    padding-top: 0.375rem;
+    /* padding: 10px 15px; */
+}
+#right >select:hover{
+    background-color: black;
+    
+}
+#alpha{
+    text-align: center;
+    /* background-color:red ; */
+    color: white;
+    margin: 17.9rem;
+}
+#alpha > h1{
+    font-size: 3rem;
+    margin-top: 0;
+}
+#alpha > p{
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    color: rgb(215, 215, 215);
+}
+
+#alpha>input{
+
+    background: rgba(22, 22, 22, 0.7);
+    height: 3.5rem;
+    width: 23rem;
+    border: 1px solid rgba(128, 128, 128, 0.7);
+    padding-left: 0.9rem;
+    border-radius: 5px;
+
+}
+
+input::placeholder{
+    color: white;
+}
+
+#alpha > button{
+    width: 10rem;
+    height: 3.7rem;
+    box-shadow: none;
+    border: none;
+    border-radius: 5px;
+    background: red;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 15px;
+    margin-left: 0.4rem;
+}
+
+#placeholder{
+    color: white;
+} 
+#first-hr{
+    height: 0.5rem;
+    background-color:#232323;
+    border: none;
+    margin-top: 1rem;
+}
+#tv{
+    /* background-color: aqua; */
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#enjoy{
+    /* background-color: yellow; */
+    width: 48%; 
+    color: white;
+}
+#enjoy >h2{
+    font-size: 2.5rem;
+}
+#enjoy>p{
+    font-size: 1rem;
+}
+#tv-video{
+    /* background-color: blue; */
+    width: 48%; 
+    position: relative;
+}
+#tv-video>img{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+
+}
+#tv-video>video{
+    position: absolute;
+    left: 13%;
+    top: 20.5%;
+    width: 73%;
+    z-index: 1;
+}
+hr{
+    height: 0.5rem;
+    background-color:#232323;
+    border: none;
+    margin-top: 4rem;
+}
+#Stranger{
+    /* background-color: aqua; */
+    padding-top: 3rem;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#div2{
+    width: 45%;
+    color: white;
+}
+#div2>h2{
+    font-size: 2.5rem;
+}
+#div2>p{
+    font-size: 1.3rem;
+}
+#hr1{
+    height:  0.5rem;
+    background-color: #232323;
+    border: none;
+    margin-top: 7.5rem;
+}
+#div4{
+    background-color: #000000;
+    width: 55%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid #5a5a5a;
+    border-radius: 10px;
+    height: 6rem;
+    margin-top: -150px;
+    position: relative;
+    z-index: 1;
+}
+#div5>img{
+    height:5rem;
+    margin-top: 8px;
+    margin-left: 10px;
+}#div6{
+    margin-left: -65px;
+}
+#div6>p{
+    margin-top: 30px;
+    color: white;
+}
+#div6>#Download{
+    color: blue;
+    margin-top: -13px;
+    font-size: 13.3px;
+}
+#div7>img{
+    height: 3.75rem;
+    margin-top: 1.2rem;
+    margin-right: 13px;
+}
+
+#tv2{
+    /* background-color: aqua; */
+    padding-top: 3rem;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#enjoy2{
+    /* background-color: yellow; */
+    width: 48%;
+    color: white;
+}
+#enjoy2>h2{
+    font-size: 2.5rem;
+}
+#enjoy2>p{
+    font-size: 1.3rem;
+}
+#tv2-video{
+    /* background-color: blue; */
+    width: 48%;
+    position: relative;
+}
+#tv2-video>img{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+#tv2-video>video{
+    position: absolute;
+    left: 19%;
+    top: 11.5%;
+    width: 61%;
+}
+#hr2{
+    height: 0.5rem;
+    background-color: #232323;
+    border: none;
+    margin-top: 3rem;
+}
+#tv3{
+    /* background-color: aqua; */
+    padding-top: 4rem;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+#enjoy3{
+    /* background-color: yellow; */
+    width: 45%;
+    color: white;
+}
+#enjoy3>h2{
+    font-size: 2.5rem;
+}
+
+#enjoy3>p{
+    font-size: 1.3rem;
+}
+#tv3-video{
+    /* background-color: blue; */
+    width: 45%;
+    position: relative;
+}
+#tv3-video>img{
+    position: relative;
+    width: 100%;
+}
+#hr3{
+    height: 0.5rem;
+    background-color: #232323;
+    border: none;
+    margin-top: 3rem;
+}
+#tv1{
+    background-color: aqua;
+    padding-top: 4rem;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#str>img{
+    padding-right: 40%;
+    height: 5rem;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    border: 2px solid grey;
+    background-color: black;
+}
+.abc{
+    padding-left: 37%;
+    bottom: -60px;
+}
+#faq{
+    /* background-color: red; */
+    width: 80%;
+    margin: auto;
+    color: white;
+    margin-top: 3rem;
+}
+#faq>h2{
+    text-align: center;
+    font-size: 2.5rem;   
+}
+#faq>.faq-cont>.que{
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 0rem 1rem;
+}
+#faq>.faq-cont>.que>h3{
+    font-size: 1.5rem;
+    font-weight: 10;
+}
+.ans{
+    background-color: #2d2d2d;
+    padding: 1rem 2rem 1rem 1rem;
+    margin-top: 2px;
+    position: relative;
+    display: none;  
+}
+.faq-cont:hover .ans{
+    display: block;
+}
+.ans>p{
+    margin: 0;    
+}
+.faq-cont{
+    margin-top: 8px;
+}
+
+@media(max-width:600px)
+{
+    #tv{
+        /* background-color: aqua; */
+        width: 80%;
+        display: block;
+        flex-direction: column;
+        
+    }
+    #enjoy{
+        /* background-color: yellow; */
+        width: 100%; 
+        text-align: center;
+    }
+    #enjoy >h2{
+        font-size: 2rem;
+    }
+    #enjoy>p{
+        font-size: 1.2rem;
+    }
+    #tv-video{
+        /* background-color: blue; */
+        width: 100%; 
+        position: relative;
+    }
+}
